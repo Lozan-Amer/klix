@@ -1,6 +1,6 @@
 # KLIX by Lozan
 
-**[lozan-amer.github.io/klix](https://lozan-amer.github.io/klix/)**
+**[klixbylozan.com](https://klixbylozan.com/)**
 
 Static one-page site. No build step: edit `index.html` and push.
 
