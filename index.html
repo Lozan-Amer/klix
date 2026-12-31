@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>KLIX by Lozan</title>
+<meta name="description" content="אתרים ואפליקציות שנראים טוב בטלפון וקל להשתמש בהם. יש לך עסק? יש לך אתר.">
+<link rel="canonical" href="https://lozan-amer.github.io/klix/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ff6a1f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KLIX by Lozan">
+<meta property="og:description" content="אתרים ואפליקציות שנראים טוב בטלפון וקל להשתמש בהם. יש לך עסק? יש לך אתר.">
+<meta property="og:url" content="https://lozan-amer.github.io/klix/">
+<meta property="og:image" content="https://lozan-amer.github.io/klix/og.jpg">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Rubik:wght@400;500;600&display=swap">
+<style>
+:root{--o:#ff6a1f;--ink:#19110d;--pink:#ffcfe2;--white:#fffdfb;--y:#e3ea2f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--o);color:var(--ink);font:17px/1.6 Rubik,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:Fredoka,Rubik,Arial,sans-serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+p{margin:0;max-width:60ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:16px;background:var(--ink);color:var(--white);font:600 17px/1.2 Rubik,Arial,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #0006;transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 #0006}
+.btn:active{transform:translateY(6px);box-shadow:0 0 0 #0006}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.works :focus-visible,.board :focus-visible,footer :focus-visible{outline-color:var(--y)}
+.skip{position:absolute;inset-inline-start:16px;top:-80px;background:var(--white);padding:12px 18px;border-radius:12px;z-index:9}.skip:focus{top:12px}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;padding:18px max(5vw,18px) 0;overflow:clip}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;max-width:1240px;margin:0 auto}
+nav .disp{font-size:24px;text-decoration:none}
+nav div{display:flex;gap:4px}
+nav div a{padding:11px 12px;font-weight:500;text-decoration:none;border-radius:12px}
+nav div a:hover{background:#fff4}
+.say{width:100%;max-width:1240px;margin:auto;padding-block:clamp(28px,5vh,60px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+h1{font-size:clamp(42px,6.6vw,84px)}
+.say p{font-size:19px;margin-bottom:20px}
+.board{width:100%;max-width:1240px;margin:0 auto;background:var(--ink);border-radius:clamp(26px,4vw,48px) clamp(26px,4vw,48px) 0 0;padding:clamp(20px,3vw,40px) clamp(14px,3vw,40px) clamp(18px,2.4vw,30px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.4vw,18px);direction:ltr}
+.key{--c:var(--white);--s:#cdbfb6;border:0;padding:0;background:none;cursor:pointer;height:clamp(118px,min(23vw,31vh),270px);position:relative;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.key::before{content:"";position:absolute;inset:16% 0 0;background:var(--s);border-radius:clamp(16px,2.2vw,30px)}
+.key span{position:absolute;inset:0 0 14%;display:grid;place-items:center;border-radius:clamp(16px,2.2vw,30px);background:linear-gradient(#fff6,#fff0 45%),var(--c);box-shadow:inset 0 0 0 2px #fff8,inset 0 -8px 14px #0001;color:var(--ink);font:700 clamp(58px,13vw,168px)/1 Fredoka,Arial,sans-serif;transition:transform .09s ease-out}
+.key.on span,.key:active span{transform:translateY(12%)}
+.key.x{--c:var(--o);--s:#b23f07}
+.key.sp{grid-column:1/-1;height:clamp(64px,10vh,96px);--c:var(--pink);--s:#d795b2}
+.key.sp span{font-size:clamp(26px,3.6vw,44px);font-weight:600}
+
+/* one straight line */
+.line{background:var(--pink);padding:clamp(64px,9vw,120px) max(5vw,18px)}
+.line .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:30px}
+.line h2{font-size:clamp(46px,7vw,92px)}
+.line .btn{min-height:68px;padding:14px 34px;font-size:21px;border-radius:20px}
+
+/* works: deliberately small */
+.works{background:var(--ink);color:var(--white);padding:40px max(5vw,18px) 12px}
+.works h2{font-size:26px}
+.works ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.works img{width:100%;height:auto;border-radius:14px}
+.works h3{font-size:18px;font-weight:600;line-height:1.25;margin-top:12px}
+.works a{display:inline-block;padding:4px 0}
+.works p{font-size:15px;line-height:1.45;color:#d8ccc5}
+
+/* contact */
+.talk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(32px,6vw,90px);align-items:center}
+fieldset{border:0;padding:0;margin:28px 0 22px}
+legend,label.n{font-weight:600;margin-bottom:10px;padding:0;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:flex;align-items:center;min-height:46px;padding:8px 18px;border-radius:14px;background:var(--white);font-weight:500;cursor:pointer;box-shadow:0 5px 0 #b23f07;transition:transform .1s,box-shadow .1s}
+.chips input:checked+label{background:var(--ink);color:var(--white);transform:translateY(5px);box-shadow:none}
+.chips input:focus-visible+label{outline:3px solid var(--ink);outline-offset:4px}
+#who{width:100%;max-width:380px;min-height:52px;border:2px solid var(--ink);border-radius:14px;background:var(--white);color:var(--ink);font:17px Rubik,Arial,sans-serif;padding:8px 16px}
+.msg{background:var(--white);border-radius:30px 30px 8px 30px;padding:clamp(24px,3vw,38px);font:500 clamp(22px,2.5vw,30px)/1.4 Fredoka,Rubik,sans-serif;max-width:none;overflow-wrap:anywhere}
+.send{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.send .b2{background:var(--white);color:var(--ink);box-shadow:0 6px 0 #b23f07}
+.direct{margin-top:26px;display:flex;flex-wrap:wrap;gap:4px 28px}
+.direct a{padding:10px 0;font-weight:600}
+footer{background:var(--ink);color:var(--white);padding:34px max(5vw,18px)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 30px}
+footer .disp{font-size:30px}footer a{display:inline-block;padding:10px 0}
+
+@media(max-width:820px){
+ .key{height:150px}h1{font-size:clamp(50px,14vw,84px)}
+ .say,.talk{grid-template-columns:minmax(0,1fr)}
+ .works ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){nav div a{padding:11px 8px}.works ul{grid-template-columns:minmax(0,1fr);gap:14px}.works li{display:flex;gap:14px;align-items:center}.works img{width:104px;flex:none}.works h3{margin:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#offer">דילוג לתוכן</a>
+<header class="hero">
+ <nav aria-label="ראשי"><a class="disp" dir="ltr" href="#top" id="top" data-name>KLIX by Lozan</a><div><a href="#work">עבודות</a><a href="#contact">יצירת קשר</a></div></nav>
+ <div class="say">
+  <h1>אתרים שבא ללחוץ עליהם</h1>
+  <div><p>אני Lozan. אתרים ואפליקציות שנראים טוב בטלפון וקל להשתמש בהם.</p><a class="btn" href="#contact">רוצה אתר כזה</a></div>
+ </div>
+ <div class="board" id="board" role="group"></div>
+</header>
+<main>
+<section class="line" id="offer"><div class="in"><h2>יש לך עסק? יש לך אתר.</h2><a class="btn" href="https://wa.me/972537208550?text=%D7%94%D7%99%D7%99%20Lozan%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%90%D7%AA%D7%A8%20%D7%9C%D7%A2%D7%A1%D7%A7%20%D7%A9%D7%9C%D7%99." target="_blank" rel="noopener">דברו איתי</a></div></section>
+
+<section class="band" id="contact"><div class="in talk">
+ <div><h2>ההודעה כבר כמעט כתובה</h2>
+  <fieldset><legend>איזה עסק יש לך?</legend><div class="chips" id="chips"></div></fieldset>
+  <label class="n" for="who">איך קוראים לך?</label><input id="who" autocomplete="given-name" maxlength="40">
+ </div>
+ <div><p class="msg" id="msg" aria-live="polite">היי Lozan, ראיתי את KLIX ואני רוצה אתר לעסק שלי.</p>
+  <div class="send"><a class="btn" id="wa" href="https://wa.me/972537208550" target="_blank" rel="noopener">שליחה ב-WhatsApp</a><a class="btn b2" id="ml" href="mailto:lozanamer22@gmail.com">שליחה במייל</a><button class="btn b2" id="cp">העתקה</button></div>
+  <div class="direct"><a href="tel:+972537208550"><bdi dir="ltr">053-720-8550</bdi></a><a href="mailto:lozanamer22@gmail.com"><bdi dir="ltr">lozanamer22@gmail.com</bdi></a></div>
+ </div>
+</div></section>
+<section class="works" id="work"><div class="in"><h2>כמה עבודות</h2><ul>
+ <li><img src="w-shop.jpg" width="640" height="440" loading="lazy" alt=""><div><h3><a href="https://adam-swied-barber-shop.netlify.app" target="_blank" rel="noopener">Adam Swied Barber Shop</a></h3><p>אתר מספרה עם קביעת תורים</p></div></li>
+ <li><img src="w-park.jpg" width="640" height="440" loading="lazy" alt=""><div><h3>ParkEasy</h3><p>אפליקציה למציאת חניה פנויה</p></div></li>
+ <li><img src="w-turim.jpg" width="640" height="440" loading="lazy" alt=""><div><h3><a href="https://turimapp.web.app" target="_blank" rel="noopener">TurimApp</a></h3><p>אפליקציית תורים לעסקים קטנים</p></div></li>
+ <li><img src="w-legal.jpg" width="640" height="440" loading="lazy" alt=""><div><h3>Legal Desk</h3><p>עוזר חכם לעורכי דין</p></div></li>
+</ul></div></section>
+</main>
+<footer><div class="in"><span class="disp" dir="ltr" data-name>KLIX by Lozan</span><a href="#top">חזרה למעלה</a></div></footer>
+<script>{
+const NAME='KLIX'; // the brand name: change it here, in <title> and in the two data-name texts
+const $=i=>document.getElementById(i);
+document.querySelectorAll('[data-name]').forEach(e=>e.textContent=NAME+' by Lozan');
+$('board').setAttribute('aria-label','מקשים שאפשר ללחוץ עליהם: '+NAME+' by Lozan');
+$('board').style.gridTemplateColumns=`repeat(${NAME.length},minmax(0,1fr))`;
+$('board').innerHTML=[...NAME].map((c,i,a)=>`<button class="key${i==a.length-1?' x':''}" data-k="${c}" data-f="${[330,392,494,587,659,784][i%6]}"><span>${c}</span></button>`).join('')+'<button class="key sp" data-f="220"><span>by Lozan</span></button>';
+// keys: sound only on a real press
+let ac;const keys=[...document.querySelectorAll('.key')];
+const dip=(k,ms=130)=>{k.classList.add('on');setTimeout(()=>k.classList.remove('on'),ms)};
+const snd=f=>{try{ac=ac||new AudioContext();ac.resume();const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.setValueAtTime(f*2,t);o.frequency.exponentialRampToValueAtTime(f,t+.05);g.gain.setValueAtTime(.16,t);g.gain.exponentialRampToValueAtTime(.001,t+.16);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.17)}catch(e){}};
+keys.forEach(k=>k.addEventListener('click',()=>{dip(k);snd(+k.dataset.f)}));
+addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.target.closest('input'))return;const k=keys.find(k=>'Key'+(k.dataset.k||'').toUpperCase()===e.code);if(k){dip(k);snd(+k.dataset.f)}});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)keys.forEach((k,i)=>setTimeout(()=>dip(k,170),700+i*190));
+
+// message
+const biz=[['מספרה או יופי','יש לי עסק בתחום היופי'],['אוכל או קפה','יש לי עסק של אוכל'],['חנות','יש לי חנות'],['קליניקה','יש לי קליניקה'],['משהו אחר','יש לי עסק']];
+$('chips').innerHTML=biz.map(([t],i)=>`<input type="radio" name="biz" id="biz${i}" value="${i}"><label for="biz${i}">${t}</label>`).join('');
+const text=()=>{const n=$('who').value.trim(),c=document.querySelector('[name=biz]:checked');return `היי Lozan, ${n?`קוראים לי ${n}. `:''}ראיתי את ${NAME}${c?`. ${biz[c.value][1]} ואני רוצה אתר.`:' ואני רוצה אתר לעסק שלי.'}`};
+const upd=()=>{const t=text();$('msg').textContent=t;$('wa').href='https://wa.me/972537208550?text='+encodeURIComponent(t);$('ml').href='mailto:lozanamer22@gmail.com?subject='+encodeURIComponent('אתר חדש')+'&body='+encodeURIComponent(t)};
+$('contact').addEventListener('input',upd);upd();
+$('cp').onclick=async()=>{let s='הועתק';try{await navigator.clipboard.writeText(text())}catch(e){const r=document.createRange();r.selectNodeContents($('msg'));getSelection().removeAllRanges();getSelection().addRange(r);s='הטקסט מסומן להעתקה'}$('cp').textContent=s;setTimeout(()=>$('cp').textContent='העתקה',2000)};
+}</script>
+</body>
+</html>
